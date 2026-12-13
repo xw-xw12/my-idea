@@ -1,0 +1,25 @@
+// Monaco 裁剪入口：只带前端栈用到的语言，砍掉 abap/apex/clojure 等几十种 basic-languages
+// （全量主 chunk 3.4MB，冷启动解析是实打实的等待）。新增语言支持往这里加一行。
+import 'monaco-editor/esm/vs/editor/edcore.main.js'
+// 语言服务贡献（补全/悬停/诊断的 Monaco 内置降级，LSP 在线时同类 provider 会关）
+import 'monaco-editor/esm/vs/language/typescript/monaco.contribution.js'
+import 'monaco-editor/esm/vs/language/css/monaco.contribution.js'
+import 'monaco-editor/esm/vs/language/html/monaco.contribution.js'
+import 'monaco-editor/esm/vs/language/json/monaco.contribution.js'
+// 基础语法高亮子集（Vue/TS 前端栈 + 常见配置/脚本）
+import 'monaco-editor/esm/vs/basic-languages/typescript/typescript.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/javascript/javascript.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/css/css.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/scss/scss.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/less/less.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/html/html.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/markdown/markdown.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/yaml/yaml.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/xml/xml.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/shell/shell.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/bat/bat.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/powershell/powershell.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/ini/ini.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/dockerfile/dockerfile.contribution.js'
+import 'monaco-editor/esm/vs/basic-languages/sql/sql.contribution.js'
+export * from 'monaco-editor/esm/vs/editor/editor.api.js'

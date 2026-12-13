@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-idea</title>
+    <style>
+      /* 首屏占位：JS 加载/挂载前也可见，绝不黑屏；Vue 挂载后自动替换 */
+      html, body { height: 100%; margin: 0; background: #131418; }
+      .boot-loading {
+        height: 100%; display: flex; flex-direction: column; gap: 16px;
+        align-items: center; justify-content: center;
+        color: #8b8e98; font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 14px;
+      }
+      .boot-logo {
+        width: 56px; height: 56px; border-radius: 15px;
+        background: linear-gradient(135deg, #6d4dff, #00c2ff); color: #fff;
+        font-weight: 800; font-size: 19px;
+        display: flex; align-items: center; justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-loading">
+        <div class="boot-logo">&lt;/&gt;</div>
+        <div>my-idea 加载中…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

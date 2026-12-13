@@ -1,0 +1,31 @@
+{
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@vue/language-server": "^3.4.1",
+    "monaco-editor": "^0.52.2",
+    "typescript": "^5.9.3",
+    "typescript-language-server": "^6.1.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  },
+  "name": "my-idea",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "dev:all": "node server/dev-all.mjs",
+    "sidecar": "node server/git-server.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node server/test-git-flow.mjs && node server/test-lsp.mjs",
+    "tauri": "tauri",
+    "fetch-node": "powershell -ExecutionPolicy Bypass -File scripts/fetch-node-sidecar.ps1",
+    "build:installer": "powershell -ExecutionPolicy Bypass -File build-installer.ps1"
+  },
+  "type": "module",
+  "version": "1.9.1"
+}

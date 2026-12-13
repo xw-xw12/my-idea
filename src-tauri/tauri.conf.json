@@ -1,0 +1,137 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "my-idea",
+  "version": "1.9.1",
+  "identifier": "local.my-idea.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "my-idea",
+        "width": 1440,
+        "height": 900,
+        "decorations": false,
+        "resizable": true,
+        "shadow": true,
+        "minWidth": 900,
+        "minHeight": 560
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis",
+      "msi"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "externalBin": [
+      "binaries/my-idea-node"
+    ],
+    "resources": {
+      "../server": "server",
+      "../node_modules/@babel/helper-string-parser": "node_modules/@babel/helper-string-parser",
+      "../node_modules/@babel/helper-validator-identifier": "node_modules/@babel/helper-validator-identifier",
+      "../node_modules/@babel/parser": "node_modules/@babel/parser",
+      "../node_modules/@babel/types": "node_modules/@babel/types",
+      "../node_modules/@emmetio/abbreviation": "node_modules/@emmetio/abbreviation",
+      "../node_modules/@emmetio/css-abbreviation": "node_modules/@emmetio/css-abbreviation",
+      "../node_modules/@emmetio/css-parser": "node_modules/@emmetio/css-parser",
+      "../node_modules/@emmetio/html-matcher": "node_modules/@emmetio/html-matcher",
+      "../node_modules/@emmetio/scanner": "node_modules/@emmetio/scanner",
+      "../node_modules/@emmetio/stream-reader": "node_modules/@emmetio/stream-reader",
+      "../node_modules/@emmetio/stream-reader-utils": "node_modules/@emmetio/stream-reader-utils",
+      "../node_modules/@johnsoncodehk/pug-beautify": "node_modules/@johnsoncodehk/pug-beautify",
+      "../node_modules/@volar/language-core": "node_modules/@volar/language-core",
+      "../node_modules/@volar/language-server": "node_modules/@volar/language-server",
+      "../node_modules/@volar/language-service": "node_modules/@volar/language-service",
+      "../node_modules/@volar/source-map": "node_modules/@volar/source-map",
+      "../node_modules/@volar/typescript": "node_modules/@volar/typescript",
+      "../node_modules/@vscode/emmet-helper": "node_modules/@vscode/emmet-helper",
+      "../node_modules/@vscode/l10n": "node_modules/@vscode/l10n",
+      "../node_modules/@vue/compiler-core": "node_modules/@vue/compiler-core",
+      "../node_modules/@vue/compiler-dom": "node_modules/@vue/compiler-dom",
+      "../node_modules/@vue/language-core": "node_modules/@vue/language-core",
+      "../node_modules/@vue/language-plugin-pug": "node_modules/@vue/language-plugin-pug",
+      "../node_modules/@vue/language-server": "node_modules/@vue/language-server",
+      "../node_modules/@vue/language-service": "node_modules/@vue/language-service",
+      "../node_modules/@vue/shared": "node_modules/@vue/shared",
+      "../node_modules/@vue/typescript-plugin": "node_modules/@vue/typescript-plugin",
+      "../node_modules/acorn": "node_modules/acorn",
+      "../node_modules/alien-signals": "node_modules/alien-signals",
+      "../node_modules/call-bind-apply-helpers": "node_modules/call-bind-apply-helpers",
+      "../node_modules/call-bound": "node_modules/call-bound",
+      "../node_modules/character-parser": "node_modules/character-parser",
+      "../node_modules/dunder-proto": "node_modules/dunder-proto",
+      "../node_modules/emmet": "node_modules/emmet",
+      "../node_modules/entities": "node_modules/entities",
+      "../node_modules/es-define-property": "node_modules/es-define-property",
+      "../node_modules/es-errors": "node_modules/es-errors",
+      "../node_modules/es-object-atoms": "node_modules/es-object-atoms",
+      "../node_modules/estree-walker": "node_modules/estree-walker",
+      "../node_modules/function-bind": "node_modules/function-bind",
+      "../node_modules/get-intrinsic": "node_modules/get-intrinsic",
+      "../node_modules/get-proto": "node_modules/get-proto",
+      "../node_modules/gopd": "node_modules/gopd",
+      "../node_modules/has-symbols": "node_modules/has-symbols",
+      "../node_modules/has-tostringtag": "node_modules/has-tostringtag",
+      "../node_modules/hasown": "node_modules/hasown",
+      "../node_modules/is-expression": "node_modules/is-expression",
+      "../node_modules/is-regex": "node_modules/is-regex",
+      "../node_modules/jsonc-parser": "node_modules/jsonc-parser",
+      "../node_modules/math-intrinsics": "node_modules/math-intrinsics",
+      "../node_modules/muggle-string": "node_modules/muggle-string",
+      "../node_modules/object-assign": "node_modules/object-assign",
+      "../node_modules/path-browserify": "node_modules/path-browserify",
+      "../node_modules/picomatch": "node_modules/picomatch",
+      "../node_modules/pug-error": "node_modules/pug-error",
+      "../node_modules/pug-lexer": "node_modules/pug-lexer",
+      "../node_modules/pug-parser": "node_modules/pug-parser",
+      "../node_modules/request-light": "node_modules/request-light",
+      "../node_modules/semver": "node_modules/semver",
+      "../node_modules/source-map-js": "node_modules/source-map-js",
+      "../node_modules/token-stream": "node_modules/token-stream",
+      "../node_modules/typescript": "node_modules/typescript",
+      "../node_modules/typescript-auto-import-cache": "node_modules/typescript-auto-import-cache",
+      "../node_modules/typescript-language-server": "node_modules/typescript-language-server",
+      "../node_modules/volar-service-css": "node_modules/volar-service-css",
+      "../node_modules/volar-service-emmet": "node_modules/volar-service-emmet",
+      "../node_modules/volar-service-html": "node_modules/volar-service-html",
+      "../node_modules/volar-service-json": "node_modules/volar-service-json",
+      "../node_modules/volar-service-pug": "node_modules/volar-service-pug",
+      "../node_modules/volar-service-pug-beautify": "node_modules/volar-service-pug-beautify",
+      "../node_modules/volar-service-typescript": "node_modules/volar-service-typescript",
+      "../node_modules/vscode-css-languageservice": "node_modules/vscode-css-languageservice",
+      "../node_modules/vscode-html-languageservice": "node_modules/vscode-html-languageservice",
+      "../node_modules/vscode-json-languageservice": "node_modules/vscode-json-languageservice",
+      "../node_modules/vscode-jsonrpc": "node_modules/vscode-jsonrpc",
+      "../node_modules/vscode-languageserver": "node_modules/vscode-languageserver",
+      "../node_modules/vscode-languageserver-protocol": "node_modules/vscode-languageserver-protocol",
+      "../node_modules/vscode-languageserver-textdocument": "node_modules/vscode-languageserver-textdocument",
+      "../node_modules/vscode-languageserver-types": "node_modules/vscode-languageserver-types",
+      "../node_modules/vscode-nls": "node_modules/vscode-nls",
+      "../node_modules/vscode-uri": "node_modules/vscode-uri",
+      "../node_modules/vue-component-meta": "node_modules/vue-component-meta"
+    },
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      }
+    }
+  }
+}
